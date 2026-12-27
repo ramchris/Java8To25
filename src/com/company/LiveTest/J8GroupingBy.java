@@ -1,6 +1,5 @@
 package com.company.LiveTest;
 
-import java.util.Arrays;
 import java.util.List;
 import java.util.Map;
 import java.util.stream.Collectors;
@@ -66,7 +65,8 @@ enum Department {
 
 public class J8GroupingBy {
 
-    static List<Employee> employeeList = Arrays.asList(
+    // Java 9+: List.of() instead of Arrays.asList()
+    static List<Employee> employeeList = List.of(
             new Employee("Tom Jones", 45, 12000.00,Department.MARKETING),
             new Employee("Harry Major", 26, 20000.00, Department.LEGAL),
             new Employee("Ethan Hardy", 65, 30000.00, Department.LEGAL),

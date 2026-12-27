@@ -23,7 +23,7 @@ public class TwoDimensionalArrayOperations
 		return matrix;
 	}
 
-	public static void main(String[] args)
+	static void main(String[] args)
 	{
 		int[][] matrix = new int[][] {{1,2}, {3,4}};
 		System.out.println("[");

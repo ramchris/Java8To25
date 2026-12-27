@@ -1,7 +1,7 @@
 package com.company.tasks;
 
+import java.time.Instant;
 import java.util.ArrayList;
-import java.util.Date;
 import java.util.List;
 import java.util.concurrent.Callable;
 import java.util.concurrent.ExecutionException;
@@ -40,7 +40,8 @@ public class MyCallable implements Callable<String> {
 			try {
 				//print the return value of Future, notice the output delay in console
 				// because Future.get() waits for task to get completed
-				System.out.println(new Date()+ "::"+fut.get());
+				// Java 8: new Date() — Java 8+: Instant.now() (java.time API)
+				System.out.println(Instant.now() + "::" + fut.get());
 			} catch (InterruptedException | ExecutionException e) {
 				e.printStackTrace();
 			}
